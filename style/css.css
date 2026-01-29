@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+} 
+
+.div-big {
+  display: flex;
+}
+ 
+
+
+
+.div-left {
+  
+  width: 20%;
+  height: 100vh;
+}
+
+.div-right {
+  
+  width: 80%;
+  height: 100vh;
+}
+
+
+.right-div-1 {
+  display: flex;
+}
+.header-div-1 {
+  margin-left: 50px;
+}
+
+
+
+.main-div-1 {
+  display: flex;
+}
+
+.main-img-1 {
+  margin-left: 700px;
+}
+
+
+
+
